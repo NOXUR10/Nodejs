@@ -1,0 +1,24 @@
+{
+  "name": "nodejs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "1-intro.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NOXUR10/Nodejs.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/NOXUR10/Nodejs/issues"
+  },
+  "homepage": "https://github.com/NOXUR10/Nodejs#readme",
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "lodash": "^4.17.23"
+  }
+}
